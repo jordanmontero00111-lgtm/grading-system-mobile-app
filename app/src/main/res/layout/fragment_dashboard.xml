@@ -1,0 +1,109 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@color/navy_900">
+
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="vertical">
+
+        <!-- Section label -->
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:gravity="center_vertical"
+            android:paddingStart="20dp" android:paddingEnd="20dp"
+            android:paddingTop="20dp" android:paddingBottom="12dp">
+            <View android:layout_width="3dp" android:layout_height="16dp"
+                android:background="@color/gold_400" android:layout_marginEnd="10dp"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="OVERVIEW" android:textColor="@color/gold_400"
+                android:textSize="11sp" android:letterSpacing="0.2"
+                android:fontFamily="sans-serif-medium"/>
+        </LinearLayout>
+
+        <!-- 2×2 stat grid -->
+        <GridLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:columnCount="2" android:paddingStart="12dp" android:paddingEnd="12dp"
+            android:paddingBottom="8dp">
+
+            <!-- Students -->
+            <LinearLayout android:layout_width="0dp" android:layout_height="100dp"
+                android:layout_columnWeight="1" android:layout_margin="6dp"
+                android:background="@drawable/stat_gold" android:orientation="vertical"
+                android:padding="16dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="STUDENTS" android:textColor="@color/gold_400"
+                    android:textSize="9sp" android:letterSpacing="0.2"/>
+                <TextView android:id="@+id/tv_students"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="0" android:textColor="@color/text_white"
+                    android:textSize="38sp" android:textStyle="bold"
+                    android:fontFamily="sans-serif-black" android:layout_marginTop="2dp"/>
+            </LinearLayout>
+
+            <!-- Subjects -->
+            <LinearLayout android:layout_width="0dp" android:layout_height="100dp"
+                android:layout_columnWeight="1" android:layout_margin="6dp"
+                android:background="@drawable/stat_cyan" android:orientation="vertical"
+                android:padding="16dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="SUBJECTS" android:textColor="@color/cyan_400"
+                    android:textSize="9sp" android:letterSpacing="0.2"/>
+                <TextView android:id="@+id/tv_subjects"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="0" android:textColor="@color/text_white"
+                    android:textSize="38sp" android:textStyle="bold"
+                    android:fontFamily="sans-serif-black" android:layout_marginTop="2dp"/>
+            </LinearLayout>
+
+            <!-- Records -->
+            <LinearLayout android:layout_width="0dp" android:layout_height="100dp"
+                android:layout_columnWeight="1" android:layout_margin="6dp"
+                android:background="@drawable/stat_pass" android:orientation="vertical"
+                android:padding="16dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="RECORDS" android:textColor="@color/pass"
+                    android:textSize="9sp" android:letterSpacing="0.2"/>
+                <TextView android:id="@+id/tv_grades"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="0" android:textColor="@color/text_white"
+                    android:textSize="38sp" android:textStyle="bold"
+                    android:fontFamily="sans-serif-black" android:layout_marginTop="2dp"/>
+            </LinearLayout>
+
+            <!-- GPA -->
+            <LinearLayout android:layout_width="0dp" android:layout_height="100dp"
+                android:layout_columnWeight="1" android:layout_margin="6dp"
+                android:background="@drawable/stat_muted" android:orientation="vertical"
+                android:padding="16dp">
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="AVG GPA" android:textColor="@color/text_muted"
+                    android:textSize="9sp" android:letterSpacing="0.2"/>
+                <TextView android:id="@+id/tv_gpa"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="—" android:textColor="@color/gold_400"
+                    android:textSize="38sp" android:textStyle="bold"
+                    android:fontFamily="sans-serif-black" android:layout_marginTop="2dp"/>
+            </LinearLayout>
+        </GridLayout>
+
+        <!-- Students section -->
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="horizontal" android:gravity="center_vertical"
+            android:paddingStart="20dp" android:paddingEnd="20dp"
+            android:paddingTop="16dp" android:paddingBottom="10dp">
+            <View android:layout_width="3dp" android:layout_height="16dp"
+                android:background="@color/gold_400" android:layout_marginEnd="10dp"/>
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="ALL STUDENTS" android:textColor="@color/gold_400"
+                android:textSize="11sp" android:letterSpacing="0.2"
+                android:fontFamily="sans-serif-medium"/>
+        </LinearLayout>
+
+        <androidx.recyclerview.widget.RecyclerView
+            android:id="@+id/rv_students"
+            android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:nestedScrollingEnabled="false"
+            android:paddingStart="12dp" android:paddingEnd="12dp"
+            android:paddingBottom="20dp" android:clipToPadding="false"/>
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

@@ -1,0 +1,158 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:orientation="vertical" android:background="@color/navy_900">
+    <androidx.appcompat.widget.Toolbar android:id="@+id/toolbar"
+        android:layout_width="match_parent" android:layout_height="?attr/actionBarSize"
+        android:background="@color/navy_800" app:titleTextColor="@color/text_white"
+        app:navigationIconTint="@color/gold_400"/>
+    <View android:layout_width="match_parent" android:layout_height="1dp"
+        android:background="@color/gold_400" android:alpha="0.5"/>
+
+    <androidx.core.widget.NestedScrollView android:layout_width="match_parent"
+        android:layout_height="0dp" android:layout_weight="1">
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+            android:orientation="vertical" android:padding="20dp">
+
+            <!-- ENROLLMENT -->
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="ENROLLMENT" android:textColor="@color/gold_400"
+                android:textSize="10sp" android:letterSpacing="0.2"
+                android:fontFamily="sans-serif-medium" android:layout_marginBottom="12dp"/>
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:hint="Student" style="@style/NavyDropdown" android:layout_marginBottom="12dp">
+                <AutoCompleteTextView android:id="@+id/sp_student"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:textColor="@color/text_white" android:inputType="none"/>
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <com.google.android.material.textfield.TextInputLayout
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:hint="Subject" style="@style/NavyDropdown" android:layout_marginBottom="12dp">
+                <AutoCompleteTextView android:id="@+id/sp_subject"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:textColor="@color/text_white" android:inputType="none"/>
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="horizontal" android:layout_marginBottom="20dp">
+                <com.google.android.material.textfield.TextInputLayout
+                    android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                    android:hint="Semester" style="@style/NavyDropdown" android:layout_marginEnd="8dp">
+                    <AutoCompleteTextView android:id="@+id/sp_semester"
+                        android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:textColor="@color/text_white" android:inputType="none"/>
+                </com.google.android.material.textfield.TextInputLayout>
+                <com.google.android.material.textfield.TextInputLayout
+                    android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                    android:hint="Academic Year" style="@style/NavyInput">
+                    <com.google.android.material.textfield.TextInputEditText android:id="@+id/et_year"
+                        android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:textColor="@color/text_white" android:inputType="text"/>
+                </com.google.android.material.textfield.TextInputLayout>
+            </LinearLayout>
+
+            <View android:layout_width="match_parent" android:layout_height="1dp"
+                android:background="@color/divider" android:layout_marginBottom="20dp"/>
+
+            <!-- GRADES -->
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="GRADES  (0 – 100  ·  whole numbers)"
+                android:textColor="@color/gold_400" android:textSize="10sp"
+                android:letterSpacing="0.2" android:fontFamily="sans-serif-medium"
+                android:layout_marginBottom="12dp"/>
+
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="horizontal" android:layout_marginBottom="12dp">
+                <com.google.android.material.textfield.TextInputLayout android:id="@+id/til_prelim"
+                    android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                    android:hint="Prelim" style="@style/NavyInput" android:layout_marginEnd="8dp">
+                    <com.google.android.material.textfield.TextInputEditText android:id="@+id/et_prelim"
+                        android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:textColor="@color/text_white" android:inputType="number" android:gravity="center"/>
+                </com.google.android.material.textfield.TextInputLayout>
+                <com.google.android.material.textfield.TextInputLayout android:id="@+id/til_pre_midterm"
+                    android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                    android:hint="Pre-Midterm" style="@style/NavyInput">
+                    <com.google.android.material.textfield.TextInputEditText android:id="@+id/et_pre_midterm"
+                        android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:textColor="@color/text_white" android:inputType="number" android:gravity="center"/>
+                </com.google.android.material.textfield.TextInputLayout>
+            </LinearLayout>
+
+            <com.google.android.material.textfield.TextInputLayout android:id="@+id/til_midterm"
+                android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:hint="Midterm" style="@style/NavyInput" android:layout_marginBottom="12dp">
+                <com.google.android.material.textfield.TextInputEditText android:id="@+id/et_midterm"
+                    android:layout_width="match_parent" android:layout_height="wrap_content"
+                    android:textColor="@color/text_white" android:inputType="number" android:gravity="center"/>
+            </com.google.android.material.textfield.TextInputLayout>
+
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:orientation="horizontal" android:layout_marginBottom="20dp">
+                <com.google.android.material.textfield.TextInputLayout android:id="@+id/til_pre_final"
+                    android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                    android:hint="Pre-Final" style="@style/NavyInput" android:layout_marginEnd="8dp">
+                    <com.google.android.material.textfield.TextInputEditText android:id="@+id/et_pre_final"
+                        android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:textColor="@color/text_white" android:inputType="number" android:gravity="center"/>
+                </com.google.android.material.textfield.TextInputLayout>
+                <com.google.android.material.textfield.TextInputLayout android:id="@+id/til_final"
+                    android:layout_width="0dp" android:layout_height="wrap_content" android:layout_weight="1"
+                    android:hint="Final" style="@style/NavyInput">
+                    <com.google.android.material.textfield.TextInputEditText android:id="@+id/et_final"
+                        android:layout_width="match_parent" android:layout_height="wrap_content"
+                        android:textColor="@color/text_white" android:inputType="number" android:gravity="center"/>
+                </com.google.android.material.textfield.TextInputLayout>
+            </LinearLayout>
+
+            <com.google.android.material.button.MaterialButton android:id="@+id/btn_compute"
+                android:layout_width="match_parent" android:layout_height="46dp"
+                android:text="▶  COMPUTE GRADE" android:textSize="13sp"
+                android:letterSpacing="0.08" android:layout_marginBottom="16dp"
+                style="@style/GoldButtonOutline"/>
+
+            <!-- Result panel -->
+            <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+                android:background="@drawable/result_bg" android:orientation="horizontal"
+                android:padding="18dp" android:gravity="center_vertical"
+                android:layout_marginBottom="20dp">
+                <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+                    android:layout_weight="1" android:orientation="vertical">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="FINAL RATING" android:textColor="@color/text_dim"
+                        android:textSize="9sp" android:letterSpacing="0.2"/>
+                    <TextView android:id="@+id/tv_rating"
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="—" android:textColor="@color/gold_400"
+                        android:textSize="32sp" android:textStyle="bold" android:fontFamily="sans-serif-black"/>
+                </LinearLayout>
+                <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:orientation="vertical" android:gravity="center">
+                    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="GRADE POINT" android:textColor="@color/text_dim"
+                        android:textSize="9sp" android:letterSpacing="0.2" android:gravity="center"/>
+                    <TextView android:id="@+id/tv_gp"
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="—" android:textColor="@color/gold_400"
+                        android:textSize="28sp" android:textStyle="bold"
+                        android:fontFamily="sans-serif-black" android:gravity="center"/>
+                    <TextView android:id="@+id/tv_remarks"
+                        android:layout_width="wrap_content" android:layout_height="wrap_content"
+                        android:text="—" android:textSize="11sp" android:textStyle="bold"
+                        android:gravity="center" android:letterSpacing="0.1"
+                        android:layout_marginTop="4dp"/>
+                </LinearLayout>
+            </LinearLayout>
+
+            <com.google.android.material.button.MaterialButton android:id="@+id/btn_save"
+                android:layout_width="match_parent" android:layout_height="52dp"
+                android:text="SAVE GRADE RECORD" android:textSize="14sp"
+                android:textStyle="bold" android:letterSpacing="0.08"
+                style="@style/GoldButton"/>
+        </LinearLayout>
+    </androidx.core.widget.NestedScrollView>
+</LinearLayout>

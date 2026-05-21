@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <!-- Navy + Gold theme -->
+    <color name="navy_900">#0B1120</color>
+    <color name="navy_800">#111827</color>
+    <color name="navy_700">#1C2B3A</color>
+    <color name="navy_600">#243447</color>
+    <color name="navy_500">#2E4057</color>
+    <color name="gold_400">#F5C842</color>
+    <color name="gold_300">#F7D46A</color>
+    <color name="gold_200">#FBE8A6</color>
+    <color name="gold_dim">#2A2210</color>
+    <color name="cyan_400">#38BDF8</color>
+    <color name="cyan_dim">#0C2030</color>
+    <color name="text_white">#F0F4FF</color>
+    <color name="text_muted">#7A90B0</color>
+    <color name="text_dim">#3D506A</color>
+    <color name="text_on_gold">#0B1120</color>
+    <color name="pass">#4ADE80</color>
+    <color name="fail">#F87171</color>
+    <color name="pass_dim">#0D2A1A</color>
+    <color name="fail_dim">#2A0D0D</color>
+    <color name="divider">#1E2D40</color>
+    <color name="splash_bg">#0B1120</color>
+</resources>

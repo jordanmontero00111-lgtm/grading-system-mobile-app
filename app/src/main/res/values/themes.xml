@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Base.Theme.GradingSystem" parent="Theme.MaterialComponents.NoActionBar">
+        <item name="colorPrimary">@color/gold_400</item>
+        <item name="colorPrimaryDark">@color/navy_900</item>
+        <item name="colorAccent">@color/gold_400</item>
+        <item name="android:colorBackground">@color/navy_900</item>
+        <item name="colorSurface">@color/navy_800</item>
+        <item name="colorOnPrimary">@color/text_on_gold</item>
+        <item name="colorOnBackground">@color/text_white</item>
+        <item name="colorOnSurface">@color/text_white</item>
+        <item name="android:statusBarColor">@color/navy_900</item>
+        <item name="android:navigationBarColor">@color/navy_800</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:textColor">@color/text_white</item>
+        <item name="android:textColorHint">@color/text_dim</item>
+        <item name="colorControlNormal">@color/text_dim</item>
+        <item name="colorControlActivated">@color/gold_400</item>
+    </style>
+    <style name="Theme.GradingSystem" parent="Base.Theme.GradingSystem"/>
+    <style name="Theme.GradingSystem.Splash" parent="Base.Theme.GradingSystem">
+        <item name="android:windowBackground">@color/splash_bg</item>
+        <item name="android:statusBarColor">@color/splash_bg</item>
+    </style>
+    <style name="NavBar" parent="Widget.MaterialComponents.BottomNavigationView">
+        <item name="backgroundTint">@color/navy_800</item>
+        <item name="itemIconTint">@color/nav_selector</item>
+        <item name="itemTextColor">@color/nav_selector</item>
+        <item name="itemRippleColor">@color/gold_dim</item>
+        <item name="elevation">12dp</item>
+    </style>
+    <style name="GoldButton" parent="Widget.MaterialComponents.Button">
+        <item name="backgroundTint">@color/gold_400</item>
+        <item name="android:textColor">@color/text_on_gold</item>
+        <item name="cornerRadius">8dp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:letterSpacing">0.04</item>
+    </style>
+    <style name="GoldButtonOutline" parent="Widget.MaterialComponents.Button.OutlinedButton">
+        <item name="strokeColor">@color/gold_400</item>
+        <item name="android:textColor">@color/gold_400</item>
+        <item name="cornerRadius">8dp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+    <style name="NavyInput" parent="Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+        <item name="boxStrokeColor">@color/stroke_selector</item>
+        <item name="boxStrokeWidth">1dp</item>
+        <item name="boxBackgroundColor">@color/navy_700</item>
+        <item name="hintTextColor">@color/hint_selector</item>
+        <item name="boxCornerRadiusTopStart">8dp</item>
+        <item name="boxCornerRadiusTopEnd">8dp</item>
+        <item name="boxCornerRadiusBottomStart">8dp</item>
+        <item name="boxCornerRadiusBottomEnd">8dp</item>
+    </style>
+    <style name="NavyDropdown" parent="Widget.MaterialComponents.TextInputLayout.OutlinedBox.ExposedDropdownMenu">
+        <item name="boxStrokeColor">@color/stroke_selector</item>
+        <item name="boxBackgroundColor">@color/navy_700</item>
+        <item name="hintTextColor">@color/hint_selector</item>
+        <item name="boxCornerRadiusTopStart">8dp</item>
+        <item name="boxCornerRadiusTopEnd">8dp</item>
+        <item name="boxCornerRadiusBottomStart">8dp</item>
+        <item name="boxCornerRadiusBottomEnd">8dp</item>
+    </style>
+</resources>

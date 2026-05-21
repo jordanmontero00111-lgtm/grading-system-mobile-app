@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="wrap_content"
+    android:orientation="vertical" android:background="@drawable/row_bg"
+    android:layout_marginStart="12dp" android:layout_marginEnd="12dp"
+    android:layout_marginTop="5dp">
+
+    <!-- Top bar with gold left accent stripe -->
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:gravity="center_vertical"
+        android:paddingStart="0dp" android:paddingEnd="14dp"
+        android:paddingTop="13dp" android:paddingBottom="10dp">
+
+        <!-- Gold accent stripe -->
+        <View android:layout_width="3dp" android:layout_height="match_parent"
+            android:background="@color/gold_400" android:layout_marginEnd="12dp"/>
+
+        <LinearLayout android:layout_width="0dp" android:layout_height="wrap_content"
+            android:layout_weight="1" android:orientation="vertical">
+            <TextView android:id="@+id/tv_student_name"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:textColor="@color/text_white" android:textSize="14sp"
+                android:textStyle="bold" android:maxLines="1" android:ellipsize="end"/>
+            <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:orientation="horizontal" android:layout_marginTop="3dp">
+                <TextView android:id="@+id/tv_student_id"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:textColor="@color/gold_400" android:textSize="10sp" android:fontFamily="monospace"/>
+                <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:text="  ·  " android:textColor="@color/text_dim" android:textSize="10sp"/>
+                <TextView android:id="@+id/tv_subject_code"
+                    android:layout_width="wrap_content" android:layout_height="wrap_content"
+                    android:textColor="@color/cyan_400" android:textSize="10sp"
+                    android:fontFamily="monospace" android:textStyle="bold"/>
+            </LinearLayout>
+            <TextView android:id="@+id/tv_subject_desc"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:textColor="@color/text_muted" android:textSize="11sp"
+                android:maxLines="1" android:ellipsize="end" android:layout_marginTop="2dp"/>
+            <TextView android:id="@+id/tv_semester"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:textColor="@color/text_dim" android:textSize="10sp" android:layout_marginTop="2dp"/>
+        </LinearLayout>
+
+        <!-- Grade point block -->
+        <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+            android:orientation="vertical" android:gravity="center" android:paddingStart="10dp">
+            <TextView android:id="@+id/tv_gp"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:textSize="24sp" android:textStyle="bold"
+                android:fontFamily="sans-serif-black" android:gravity="center"/>
+            <TextView android:id="@+id/tv_remarks"
+                android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:textSize="9sp" android:textStyle="bold" android:gravity="center"
+                android:letterSpacing="0.08" android:layout_marginTop="2dp"/>
+        </LinearLayout>
+    </LinearLayout>
+
+    <!-- 5-slot grade breakdown -->
+    <LinearLayout android:layout_width="match_parent" android:layout_height="40dp"
+        android:orientation="horizontal" android:background="@drawable/breakdown_bg">
+        <LinearLayout android:layout_width="0dp" android:layout_height="match_parent"
+            android:layout_weight="1" android:orientation="vertical" android:gravity="center">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="P" android:textColor="@color/text_dim" android:textSize="8sp" android:letterSpacing="0.1"/>
+            <TextView android:id="@+id/tv_p" android:layout_width="wrap_content"
+                android:layout_height="wrap_content" android:textColor="@color/text_white"
+                android:textSize="14sp" android:textStyle="bold"/>
+        </LinearLayout>
+        <View android:layout_width="1dp" android:layout_height="match_parent" android:background="@color/divider"/>
+        <LinearLayout android:layout_width="0dp" android:layout_height="match_parent"
+            android:layout_weight="1" android:orientation="vertical" android:gravity="center">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="PM" android:textColor="@color/text_dim" android:textSize="8sp"/>
+            <TextView android:id="@+id/tv_pm" android:layout_width="wrap_content"
+                android:layout_height="wrap_content" android:textColor="@color/text_white"
+                android:textSize="14sp" android:textStyle="bold"/>
+        </LinearLayout>
+        <View android:layout_width="1dp" android:layout_height="match_parent" android:background="@color/divider"/>
+        <LinearLayout android:layout_width="0dp" android:layout_height="match_parent"
+            android:layout_weight="1" android:orientation="vertical" android:gravity="center">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="M" android:textColor="@color/text_dim" android:textSize="8sp"/>
+            <TextView android:id="@+id/tv_m" android:layout_width="wrap_content"
+                android:layout_height="wrap_content" android:textColor="@color/text_white"
+                android:textSize="14sp" android:textStyle="bold"/>
+        </LinearLayout>
+        <View android:layout_width="1dp" android:layout_height="match_parent" android:background="@color/divider"/>
+        <LinearLayout android:layout_width="0dp" android:layout_height="match_parent"
+            android:layout_weight="1" android:orientation="vertical" android:gravity="center">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="PF" android:textColor="@color/text_dim" android:textSize="8sp"/>
+            <TextView android:id="@+id/tv_pf" android:layout_width="wrap_content"
+                android:layout_height="wrap_content" android:textColor="@color/text_white"
+                android:textSize="14sp" android:textStyle="bold"/>
+        </LinearLayout>
+        <View android:layout_width="1dp" android:layout_height="match_parent" android:background="@color/divider"/>
+        <LinearLayout android:layout_width="0dp" android:layout_height="match_parent"
+            android:layout_weight="1" android:orientation="vertical" android:gravity="center">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="F" android:textColor="@color/text_dim" android:textSize="8sp"/>
+            <TextView android:id="@+id/tv_f" android:layout_width="wrap_content"
+                android:layout_height="wrap_content" android:textColor="@color/text_white"
+                android:textSize="14sp" android:textStyle="bold"/>
+        </LinearLayout>
+        <View android:layout_width="1dp" android:layout_height="match_parent" android:background="@color/divider"/>
+        <LinearLayout android:layout_width="0dp" android:layout_height="match_parent"
+            android:layout_weight="1" android:orientation="vertical" android:gravity="center">
+            <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+                android:text="AVG" android:textColor="@color/gold_400" android:textSize="8sp"/>
+            <TextView android:id="@+id/tv_rating" android:layout_width="wrap_content"
+                android:layout_height="wrap_content" android:textColor="@color/gold_400"
+                android:textSize="12sp" android:textStyle="bold"/>
+        </LinearLayout>
+    </LinearLayout>
+</LinearLayout>

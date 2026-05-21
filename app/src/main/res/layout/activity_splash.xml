@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent" android:layout_height="match_parent"
+    android:background="@color/navy_900" android:gravity="center"
+    android:orientation="vertical" android:padding="40dp">
+
+    <!-- Gold diamond icon -->
+    <TextView android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="◆" android:textColor="@color/gold_400"
+        android:textSize="56sp" android:layout_marginBottom="24dp"/>
+
+    <TextView android:id="@+id/tv_title"
+        android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="GRADING" android:textColor="@color/text_white"
+        android:textSize="38sp" android:textStyle="bold"
+        android:fontFamily="sans-serif-black" android:letterSpacing="0.2"/>
+
+    <TextView android:id="@+id/tv_subtitle"
+        android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="SYSTEM" android:textColor="@color/gold_400"
+        android:textSize="38sp" android:textStyle="bold"
+        android:fontFamily="sans-serif-black" android:letterSpacing="0.2"/>
+
+    <!-- Gold divider -->
+    <View android:layout_width="48dp" android:layout_height="2dp"
+        android:background="@color/gold_400" android:layout_marginTop="20dp" android:layout_marginBottom="16dp"/>
+
+    <TextView android:id="@+id/tv_tagline"
+        android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:text="College Academic Records" android:textColor="@color/text_muted"
+        android:textSize="12sp" android:letterSpacing="0.12"/>
+
+    <!-- Loading dots -->
+    <LinearLayout android:layout_width="wrap_content" android:layout_height="wrap_content"
+        android:orientation="horizontal" android:layout_marginTop="64dp">
+        <TextView android:id="@+id/dot1" android:layout_width="7dp" android:layout_height="7dp"
+            android:background="@drawable/circle_gold" android:alpha="0.3" android:layout_marginEnd="8dp"/>
+        <TextView android:id="@+id/dot2" android:layout_width="7dp" android:layout_height="7dp"
+            android:background="@drawable/circle_gold" android:alpha="0.3" android:layout_marginEnd="8dp"/>
+        <TextView android:id="@+id/dot3" android:layout_width="7dp" android:layout_height="7dp"
+            android:background="@drawable/circle_gold" android:alpha="0.3"/>
+    </LinearLayout>
+</LinearLayout>
